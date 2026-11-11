@@ -1,2 +1,2 @@
 # 600Capstone
-STAT 600 Capstone repository 
+This is the STAT 600 Capstone project for Yimin, Adriel, and Ziyi
